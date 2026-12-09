@@ -1,0 +1,35 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Table Reservation Manager</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Table Reservation Manager</h1>
+    <p>Olive &amp; Ember · tonight's bookings, tables and waitlist in one host-stand view.</p>
+  </div>
+  <div class="actions">
+    <button class="primary" id="walkInBtn">Add sample walk-in</button>
+    <button class="ghost" id="resetBtn">Reset demo</button>
+  </div>
+</header>
+<section class="stats"><div class="card"><span>Active bookings</span><strong id="statBookings">–</strong></div><div class="card"><span>Guests expected</span><strong id="statGuests">–</strong></div><div class="card"><span>Seated now</span><strong id="statSeated">–</strong></div><div class="card"><span>Pending / waitlist</span><strong id="statPending">–</strong></div><div class="card"><span>Largest party</span><strong id="statLargest">–</strong></div></section>
+<section class="toolbar">
+  <div id="filters"></div>
+  <input id="search" type="search" placeholder="Search guest, area, table…" aria-label="Search">
+</section>
+<p id="countLine" class="count"></p>
+<main>
+  <section id="list" aria-label="List"></section>
+  <aside id="detail" aria-label="Details"></aside>
+</main>
+<footer>Built by <a href="https://github.com/frenkiofficial">@frenkiofficial</a></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
